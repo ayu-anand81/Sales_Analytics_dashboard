@@ -14,7 +14,7 @@ A beginner-friendly Python data analysis project, that transforms raw sales numb
 
 This project analyzes 12 months of retail sales data across revenue, profit, orders, and product categories. It produces an executive-style dashboard with four charts and prints a quick business summary to the terminal.
 
-**Built with:** Python · Pandas · Matplotlib
+**Built with:** Python · Pandas · Matplotlib . Seaborn
 
 ---
 
