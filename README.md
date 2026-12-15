@@ -1,6 +1,6 @@
 # 📊 Business Sales Analytics Dashboard
 
-A beginner-friendly Python data analysis project that transforms raw sales numbers into a clean, visual 4-panel dashboard — built with Pandas and Matplotlib.
+A beginner-friendly Python data analysis project, that transforms raw sales numbers into a clean, visual 4-panel dashboard — built with Pandas and Matplotlib.
 
 ---
 
